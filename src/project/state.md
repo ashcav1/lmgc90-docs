@@ -1,14 +1,28 @@
 # Where things stand
 
-_Written 18 November 2026. The tables are regenerated from what the lab Mac pushes
+_Written 8 December 2026. The tables are regenerated from what the lab Mac pushes
 to GitHub._
 
-**The short version.** We simulate Hera's [Milani](../glossary.md#milani) CubeSat
-landing on ground like [Dimorphos](../glossary.md#dimorphos)'s and
-[Didymos](../glossary.md#didymos)'s, and measure how it bounces. The study now has one job:
-settle [six standard beds](beds.md), run [the same drops](results.md) on each, and compare.
+**The short version.** Two studies share this project. The first simulated Hera's
+[Milani](../glossary.md#milani) CubeSat landing on ground like
+[Dimorphos](../glossary.md#dimorphos)'s and [Didymos](../glossary.md#didymos)'s, on
+[six standard beds](beds.md) with [the same drops](results.md) on each; it stopped on
+12 November. The second, running now, drops a boulder onto a settled bed of rocks and records
+every stone the impact throws out, for the lookup table that GUBAS (the code that follows the
+binary asteroid and its debris) will use.
 
 {{#include generated/status.md}}
+
+**8 December: 11 of the 27 boulder impacts are done, and a second list of 26 has started beside them.** In each impact a boulder 50 cm long (28 kg) or 25 cm long (3.5 kg) hits a settled bed of rocks 1.2 m deep at 2.5 to 40 cm/s, at 45° from vertical unless stated. The free patch is the round part of the bed around the impact point whose stones can move; the rest of the bed holds still.
+
+- **Beds.** Five of the ten beds are settled (A1, A2, A3, A5 and B3). Three failed to settle: A4, and B1 and B5, where the simulation crashed while pouring stones onto the bed's boulder layer. B2 and B4 are still settling; B2 should be ready about 13 to 15 December, and bed B1's impacts then run on it.
+- **On bed A** (boulders and small stones mixed), the boulder bounced off in every impact. On A1 at 45° it kept about 60 % of its speed at every speed from 2.5 to 20 cm/s; straight down it kept 37 %, and glancing (70° from vertical) 40 %. A1's impacts threw 1 to 16 stones.
+- **The same 10 cm/s impact on other beds** kept 26 % of its speed on A2 (a second pour of A1's recipe), 48 % on A3 and 35 % on A5. Two pours of one recipe can differ this much, so the second list repeats the 10 cm/s impact at a second spot on A1 and B3.
+- **On bed B3** (stones on top of boulders), the boulder kept 31 % of its speed and threw 39 stones; 16 of them left the free patch, and the stones it threw weighed 1.2 times the boulder.
+- **The second list** runs on A1 and B3, the two beds already impacted without a failure, for now 17 impacts at a time: bed B's speed series on B3 (in place of the failed B1), 8 impacts at the pull of Didymos's equator, the 25 cm boulder's series on A1, and the 10 cm/s impacts at a second spot. By our estimate it ends about 21 December, and by 28 December even if every impact runs to its time limit. Results are wanted by 2 January. The 50 cm boulder at 40 cm/s on bed B takes three to four weeks, so it will not finish by then.
+- **Didymos's equator, corrected.** For ground turning with Didymos, the pull that counts is gravity minus the spin: Didymos spins once every 2.26 hours, which cancels about nine tenths of its gravity at the equator, leaving 2.3e-5 m/s² (between 1.2e-5 and 5.5e-5 around the equator), about half of Dimorphos's 5e-5. A Dimorphos impact therefore stands for an impact at Didymos's equator at 0.68 times its speed, not at twice its speed as the workbook said before (that used gravity alone). Eight impacts now run at 2.3e-5 directly, and two of them check the conversion.
+- **Also corrected:** the 50 cm boulder weighs 28 kg, not about 60 kg as the design notes said; every impact used the same boulder, so the results are consistent.
+- **One workbook** now lists every bed and every impact of both lists, with each finished impact's results: `reports/labmac/hera/Hera_impact_plan.xlsx` in the repository. There is no other copy. Old data that no list uses (the first pours of the five bed B recipes, replaced on 19 November; the trial impacts' folders; the trial settling pieces) was moved to an archive folder on the lab Mac: 9.4 GB, nothing deleted.
 
 **18 November: the boulder-impact campaign is ready to start on the lab Mac, as one queue.** One command settles the ten new beds and runs every impact: an impact starts by itself as soon as its bed is settled and a processor core is free. The plan is production only, 27 impacts: a 50 cm boulder at 2.5, 5, 10, 20 and 40 cm/s on the two main beds, straight-down and glancing impacts, a 25 cm boulder on deep small stones, and the same reference impact on each of the eight variant beds.
 
@@ -66,7 +80,7 @@ Most of a drop's disk space was its ParaView frames, so each drop now keeps its 
 - **Gravity does not change a settled pile**, so [each body's gravity goes into its drops](beds.md).
 - **The fastest drops were capped.** Planned landings on Dimorphos are about 7-9 cm/s, and a craft leaves again above about 8-10 cm/s, so drops stop at 16 cm/s there and at 32 cm/s on Didymos.
 
-**What's next:** [the plan](plan.md).
+**What's next for the boulder impacts:** the two lists run on the lab Mac until about 21 December; the workbook and this page are updated as impacts finish. For the CubeSat drops: [the plan](plan.md).
 
 ## Where to find things
 
